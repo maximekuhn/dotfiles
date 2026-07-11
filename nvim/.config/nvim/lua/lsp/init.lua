@@ -1,4 +1,5 @@
 require("lsp.gopls")
+require("lsp.rust_analyzer")
 require("lsp.tailwindcss")
 
 vim.api.nvim_create_autocmd("LspAttach", {
@@ -53,6 +54,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
 		-- Only whitelisted formatters referenced here will apply format on save through LSP.
 		local formatters = {
 			gopls = true,
+			rust_analyzer = true,
 		}
 		if client:supports_method("textDocument/formatting") and formatters[client.name] then
 			vim.api.nvim_create_autocmd("BufWritePre", {
