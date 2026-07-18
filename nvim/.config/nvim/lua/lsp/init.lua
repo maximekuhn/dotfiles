@@ -1,6 +1,7 @@
 require("lsp.gopls")
 require("lsp.rust_analyzer")
 require("lsp.tailwindcss")
+require("lsp.godotls")
 
 vim.api.nvim_create_autocmd("LspAttach", {
 	group = vim.api.nvim_create_augroup("my.lsp.config", {}),
